@@ -18,7 +18,6 @@ Read the repository's own `CONTRIBUTING.md` first. Some Candle repositories are 
 
 - [candledottv/agentic](https://github.com/candledottv/agentic): the MIT source of the CLI, SDK, MCP server and agent skills. A read-only mirror.
 - [candledottv/cli](https://github.com/candledottv/cli): signed releases of the Candle CLI.
-- [candledottv/tui](https://github.com/candledottv/tui): signed releases, issues and docs for the Candle TUI.
 - [candledottv/homebrew-tap](https://github.com/candledottv/homebrew-tap): the Homebrew formula. The release workflow updates it.
 
 ## Documentation
